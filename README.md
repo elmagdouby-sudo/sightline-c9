@@ -9,6 +9,7 @@ Sightline is a broadcast-grade tactical scouting and pre-match coaching workbenc
 ## Live Demo & Verified Corpus Coverage
 
 - **Live Hosted Demo (Cloudflare Workers Edge):** https://sightline.wood-vertebra-d37.workers.dev
+- **Demo Video Walkthrough (YouTube, 2:08):** https://youtu.be/_vWvz5QAkZ0
 - **Premier Corpus Indexed:** **155 official GRID VALORANT series** (**389 valid finished maps**, **8,188 rounds**) spanning VCT Americas 2025 (Kickoff, Stage 1, Stage 2), VALORANT Masters Toronto 2025, Game Changers Championship 2025, and Game Changers NA Split 2 2026 — featuring **Cloud9** (45 maps) and **Cloud9 GC** (21 maps) alongside 30 top opponents.
 - **Spatial Telemetry:** **306,340 mapped utility casts**, including **84,941 pre-barrier Buy-Phase setups** recovered from `val-ability-supplements` (`in_grid: false`), plus **2,256 tracked Operator rounds** across patches `10.00` through `13.05`.
 
