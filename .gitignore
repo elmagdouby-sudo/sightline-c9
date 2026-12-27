@@ -1,0 +1,32 @@
+# Dependencies & build output
+node_modules/
+dist/
+.wrangler/
+*.local
+tsconfig.tsbuildinfo
+
+# Sky's The Limit 2026 hackathon data: licensed, NEVER commit raw data or extracts
+stl-hackathon-2026-grid-starter/
+grid-starter-data/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+meta/
+series.csv
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+
+# Video render intermediates
+video_build/
+
+# Keep shared JetBrains project config (.idea/runConfigurations, .idea/modules.xml, etc.)
+# Ignore only user-specific IDE transient state
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/shelf/

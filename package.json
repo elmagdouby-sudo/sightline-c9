@@ -1,0 +1,27 @@
+{
+  "name": "sightline-c9",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Sightline — VALORANT & Game Changers Tactical Scouting, Utility Placement & Operator Profiler for Cloud9 (Sky's The Limit 2026)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "data:build": "python pipeline/build_scouting_data.py",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "@vitejs/plugin-react": "^4.5.0",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "wrangler": "^4.177.0"
+  }
+}

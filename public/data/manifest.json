@@ -1,0 +1,2525 @@
+{
+  "generatedAt": "2026-12-27T10:39:16.200668+00:00",
+  "provenance": {
+    "source": "GRID Official Match Telemetry + Cloud9 VALORANT Ability Spatial Supplements (2025\u20132026)",
+    "seriesAnalyzed": 155,
+    "gamesAnalyzed": 389,
+    "roundsAnalyzed": 8188,
+    "utilityCastsAnalyzed": 306340,
+    "buyPhaseSetupsCaptured": 84941,
+    "operatorRoundsTracked": 2256,
+    "highRate5HzPct": 39.2,
+    "invalidSeriesExcluded": 39,
+    "rolledBackGamesExcluded": 8,
+    "events": [
+      "Game Changers Championship - 2025",
+      "Game Changers NA - Split 2 2026",
+      "VALORANT Masters - Masters Toronto",
+      "VCT Americas - Kickoff 2025",
+      "VCT Americas - Stage 1 2025",
+      "VCT Americas - Stage 2 2025"
+    ],
+    "patches": [
+      "10.00",
+      "10.01",
+      "10.05",
+      "10.06",
+      "10.07",
+      "10.10",
+      "11.00",
+      "11.09",
+      "12.11",
+      "13.01",
+      "13.02",
+      "13.04",
+      "13.05"
+    ]
+  },
+  "maps": {
+    "lotus": {
+      "id": "lotus",
+      "displayName": "Lotus",
+      "image": "/maps/lotus.png",
+      "callouts": [
+        {
+          "name": "A Top",
+          "u": 0.8181,
+          "v": 0.251,
+          "isSite": false
+        },
+        {
+          "name": "A Drop",
+          "u": 0.8935,
+          "v": 0.2326,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.8549,
+          "v": 0.3608,
+          "isSite": true
+        },
+        {
+          "name": "A Hut",
+          "u": 0.8549,
+          "v": 0.3477,
+          "isSite": false
+        },
+        {
+          "name": "A Tree",
+          "u": 0.8549,
+          "v": 0.475,
+          "isSite": false
+        },
+        {
+          "name": "A Door",
+          "u": 0.8295,
+          "v": 0.5139,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.7543,
+          "v": 0.537,
+          "isSite": false
+        },
+        {
+          "name": "A Rubble",
+          "u": 0.8089,
+          "v": 0.6009,
+          "isSite": false
+        },
+        {
+          "name": "A Root",
+          "u": 0.692,
+          "v": 0.6009,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.6655,
+          "v": 0.7244,
+          "isSite": false
+        },
+        {
+          "name": "C Lobby",
+          "u": 0.3413,
+          "v": 0.8167,
+          "isSite": false
+        },
+        {
+          "name": "B Pillars",
+          "u": 0.5029,
+          "v": 0.661,
+          "isSite": false
+        },
+        {
+          "name": "B Main",
+          "u": 0.4513,
+          "v": 0.5666,
+          "isSite": false
+        },
+        {
+          "name": "C Door",
+          "u": 0.3286,
+          "v": 0.5708,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.5029,
+          "v": 0.4593,
+          "isSite": true
+        },
+        {
+          "name": "A Link",
+          "u": 0.6051,
+          "v": 0.485,
+          "isSite": false
+        },
+        {
+          "name": "B Upper",
+          "u": 0.564,
+          "v": 0.3646,
+          "isSite": false
+        },
+        {
+          "name": "C Waterfall",
+          "u": 0.3112,
+          "v": 0.4339,
+          "isSite": false
+        },
+        {
+          "name": "C Link",
+          "u": 0.3556,
+          "v": 0.3775,
+          "isSite": false
+        },
+        {
+          "name": "Stairs",
+          "u": 0.7328,
+          "v": 0.3232,
+          "isSite": false
+        },
+        {
+          "name": "C Mound",
+          "u": 0.3413,
+          "v": 0.6396,
+          "isSite": false
+        },
+        {
+          "name": "C Main",
+          "u": 0.2281,
+          "v": 0.5353,
+          "isSite": false
+        },
+        {
+          "name": "C Bend",
+          "u": 0.0745,
+          "v": 0.5104,
+          "isSite": false
+        },
+        {
+          "name": "C Site",
+          "u": 0.1476,
+          "v": 0.437,
+          "isSite": true
+        },
+        {
+          "name": "C Hall",
+          "u": 0.1476,
+          "v": 0.3488,
+          "isSite": false
+        },
+        {
+          "name": "C Gravel",
+          "u": 0.3286,
+          "v": 0.2743,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.577,
+          "v": 0.2203,
+          "isSite": false
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.5108,
+          "v": 0.8169,
+          "isSite": false
+        }
+      ]
+    },
+    "haven": {
+      "id": "haven",
+      "displayName": "Haven",
+      "image": "/maps/haven.png",
+      "callouts": [
+        {
+          "name": "Garden",
+          "u": 0.7422,
+          "v": 0.4102,
+          "isSite": false
+        },
+        {
+          "name": "A Link",
+          "u": 0.2898,
+          "v": 0.3244,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.6239,
+          "v": 0.3848,
+          "isSite": false
+        },
+        {
+          "name": "A Long",
+          "u": 0.5759,
+          "v": 0.177,
+          "isSite": false
+        },
+        {
+          "name": "A Sewer",
+          "u": 0.4998,
+          "v": 0.3838,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.4015,
+          "v": 0.1695,
+          "isSite": true
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.8952,
+          "v": 0.5121,
+          "isSite": false
+        },
+        {
+          "name": "Back",
+          "u": 0.2936,
+          "v": 0.4953,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.4011,
+          "v": 0.5014,
+          "isSite": true
+        },
+        {
+          "name": "C Link",
+          "u": 0.3431,
+          "v": 0.6493,
+          "isSite": false
+        },
+        {
+          "name": "C Lobby",
+          "u": 0.6644,
+          "v": 0.7659,
+          "isSite": false
+        },
+        {
+          "name": "C Long",
+          "u": 0.6441,
+          "v": 0.8945,
+          "isSite": false
+        },
+        {
+          "name": "C Garage",
+          "u": 0.4935,
+          "v": 0.6292,
+          "isSite": false
+        },
+        {
+          "name": "C Window",
+          "u": 0.419,
+          "v": 0.6435,
+          "isSite": false
+        },
+        {
+          "name": "C Site",
+          "u": 0.4177,
+          "v": 0.8211,
+          "isSite": true
+        },
+        {
+          "name": "Cubby",
+          "u": 0.6013,
+          "v": 0.8017,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.1398,
+          "v": 0.4218,
+          "isSite": false
+        },
+        {
+          "name": "Mid Doors",
+          "u": 0.6237,
+          "v": 0.6314,
+          "isSite": false
+        },
+        {
+          "name": "Mid Courtyard",
+          "u": 0.59,
+          "v": 0.5061,
+          "isSite": false
+        },
+        {
+          "name": "Mid Window",
+          "u": 0.6759,
+          "v": 0.4965,
+          "isSite": false
+        },
+        {
+          "name": "A Tower",
+          "u": 0.308,
+          "v": 0.1386,
+          "isSite": false
+        }
+      ]
+    },
+    "pearl": {
+      "id": "pearl",
+      "displayName": "Pearl",
+      "image": "/maps/pearl.png",
+      "callouts": [
+        {
+          "name": "B Hall",
+          "u": 0.094,
+          "v": 0.3314,
+          "isSite": false
+        },
+        {
+          "name": "Mid Doors",
+          "u": 0.5271,
+          "v": 0.5493,
+          "isSite": false
+        },
+        {
+          "name": "Mid Connector",
+          "u": 0.6209,
+          "v": 0.4443,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Water",
+          "u": 0.6209,
+          "v": 0.307,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.51,
+          "v": 0.0508,
+          "isSite": false
+        },
+        {
+          "name": "A Flowers",
+          "u": 0.676,
+          "v": 0.1934,
+          "isSite": false
+        },
+        {
+          "name": "A Secret",
+          "u": 0.7793,
+          "v": 0.1003,
+          "isSite": false
+        },
+        {
+          "name": "A Dugout",
+          "u": 0.9371,
+          "v": 0.3185,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.9149,
+          "v": 0.4001,
+          "isSite": true
+        },
+        {
+          "name": "Defender Side Records",
+          "u": 0.3658,
+          "v": 0.2161,
+          "isSite": false
+        },
+        {
+          "name": "Mid Top",
+          "u": 0.537,
+          "v": 0.7542,
+          "isSite": false
+        },
+        {
+          "name": "B Tunnel",
+          "u": 0.3124,
+          "v": 0.2161,
+          "isSite": false
+        },
+        {
+          "name": "B Tower",
+          "u": 0.2581,
+          "v": 0.2504,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.7788,
+          "v": 0.4193,
+          "isSite": false
+        },
+        {
+          "name": "Restaurant",
+          "u": 0.6999,
+          "v": 0.5704,
+          "isSite": false
+        },
+        {
+          "name": "B Link",
+          "u": 0.4343,
+          "v": 0.5648,
+          "isSite": false
+        },
+        {
+          "name": "Art",
+          "u": 0.7462,
+          "v": 0.5602,
+          "isSite": false
+        },
+        {
+          "name": "A Link",
+          "u": 0.7755,
+          "v": 0.4437,
+          "isSite": false
+        },
+        {
+          "name": "Mid Plaza",
+          "u": 0.4551,
+          "v": 0.7015,
+          "isSite": false
+        },
+        {
+          "name": "Mid Shops",
+          "u": 0.3674,
+          "v": 0.8536,
+          "isSite": false
+        },
+        {
+          "name": "Club",
+          "u": 0.3674,
+          "v": 0.8536,
+          "isSite": false
+        },
+        {
+          "name": "B Ramp",
+          "u": 0.1841,
+          "v": 0.7795,
+          "isSite": false
+        },
+        {
+          "name": "B Main",
+          "u": 0.1392,
+          "v": 0.6001,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.2582,
+          "v": 0.4636,
+          "isSite": true
+        },
+        {
+          "name": "B Screen",
+          "u": 0.0904,
+          "v": 0.4277,
+          "isSite": false
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.4337,
+          "v": 0.9589,
+          "isSite": false
+        }
+      ]
+    },
+    "icebox": {
+      "id": "icebox",
+      "displayName": "Icebox",
+      "image": "/maps/icebox.png",
+      "callouts": [
+        {
+          "name": "B Garage",
+          "u": 0.3576,
+          "v": 0.3947,
+          "isSite": false
+        },
+        {
+          "name": "A Belt",
+          "u": 0.399,
+          "v": 0.8231,
+          "isSite": false
+        },
+        {
+          "name": "A Nest",
+          "u": 0.525,
+          "v": 0.7835,
+          "isSite": false
+        },
+        {
+          "name": "A Pipes",
+          "u": 0.4926,
+          "v": 0.7475,
+          "isSite": false
+        },
+        {
+          "name": "Rafters",
+          "u": 0.7662,
+          "v": 0.7691,
+          "isSite": false
+        },
+        {
+          "name": "A Screen",
+          "u": 0.6996,
+          "v": 0.6719,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.6906,
+          "v": 0.7655,
+          "isSite": true
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.1398,
+          "v": 0.5873,
+          "isSite": false
+        },
+        {
+          "name": "B Yellow",
+          "u": 0.4584,
+          "v": 0.1571,
+          "isSite": false
+        },
+        {
+          "name": "Back",
+          "u": 0.7676,
+          "v": 0.2866,
+          "isSite": false
+        },
+        {
+          "name": "Cubby",
+          "u": 0.39,
+          "v": 0.2291,
+          "isSite": false
+        },
+        {
+          "name": "B Green",
+          "u": 0.4098,
+          "v": 0.3371,
+          "isSite": false
+        },
+        {
+          "name": "B Hall",
+          "u": 0.6798,
+          "v": 0.2831,
+          "isSite": false
+        },
+        {
+          "name": "B Hut",
+          "u": 0.777,
+          "v": 0.4073,
+          "isSite": false
+        },
+        {
+          "name": "B Kitchen",
+          "u": 0.7053,
+          "v": 0.4646,
+          "isSite": false
+        },
+        {
+          "name": "B Orange",
+          "u": 0.5826,
+          "v": 0.3502,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.6456,
+          "v": 0.1805,
+          "isSite": true
+        },
+        {
+          "name": "B Snowman",
+          "u": 0.7454,
+          "v": 0.1427,
+          "isSite": false
+        },
+        {
+          "name": "B Snow Pile",
+          "u": 0.6402,
+          "v": 0.4325,
+          "isSite": false
+        },
+        {
+          "name": "Tube",
+          "u": 0.552,
+          "v": 0.4703,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.9696,
+          "v": 0.5747,
+          "isSite": false
+        },
+        {
+          "name": "Mid Blue",
+          "u": 0.5304,
+          "v": 0.5081,
+          "isSite": false
+        },
+        {
+          "name": "Mid Boiler",
+          "u": 0.6708,
+          "v": 0.5477,
+          "isSite": false
+        },
+        {
+          "name": "Mid Pallet",
+          "u": 0.588,
+          "v": 0.6251,
+          "isSite": false
+        },
+        {
+          "name": "B Fence",
+          "u": 0.7191,
+          "v": 0.2786,
+          "isSite": false
+        }
+      ]
+    },
+    "fracture": {
+      "id": "fracture",
+      "displayName": "Fracture",
+      "image": "/maps/fracture.png",
+      "callouts": [
+        {
+          "name": "Attacker Side Bridge",
+          "u": 0.498,
+          "v": 0.126,
+          "isSite": false
+        },
+        {
+          "name": "Bench",
+          "u": 0.331,
+          "v": 0.261,
+          "isSite": false
+        },
+        {
+          "name": "B Arcade",
+          "u": 0.231,
+          "v": 0.3618,
+          "isSite": false
+        },
+        {
+          "name": "B Tower",
+          "u": 0.1201,
+          "v": 0.4418,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.0935,
+          "v": 0.518,
+          "isSite": true
+        },
+        {
+          "name": "B Generator",
+          "u": 0.2933,
+          "v": 0.5036,
+          "isSite": false
+        },
+        {
+          "name": "B Link",
+          "u": 0.3432,
+          "v": 0.4384,
+          "isSite": false
+        },
+        {
+          "name": "B Canteen",
+          "u": 0.3122,
+          "v": 0.6012,
+          "isSite": false
+        },
+        {
+          "name": "A Link",
+          "u": 0.6585,
+          "v": 0.4868,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.5041,
+          "v": 0.4417,
+          "isSite": false
+        },
+        {
+          "name": "B Main",
+          "u": 0.1402,
+          "v": 0.6905,
+          "isSite": false
+        },
+        {
+          "name": "B Tree",
+          "u": 0.2364,
+          "v": 0.7686,
+          "isSite": false
+        },
+        {
+          "name": "B Tunnel",
+          "u": 0.2404,
+          "v": 0.5785,
+          "isSite": false
+        },
+        {
+          "name": "Hall",
+          "u": 0.7174,
+          "v": 0.7609,
+          "isSite": false
+        },
+        {
+          "name": "A Door",
+          "u": 0.7083,
+          "v": 0.7029,
+          "isSite": false
+        },
+        {
+          "name": "A Rope",
+          "u": 0.6391,
+          "v": 0.6381,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.8261,
+          "v": 0.6973,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.8201,
+          "v": 0.5221,
+          "isSite": true
+        },
+        {
+          "name": "A Drop",
+          "u": 0.7774,
+          "v": 0.43,
+          "isSite": false
+        },
+        {
+          "name": "A Dish",
+          "u": 0.6655,
+          "v": 0.2747,
+          "isSite": false
+        },
+        {
+          "name": "Gate",
+          "u": 0.679,
+          "v": 0.1448,
+          "isSite": false
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.483,
+          "v": 0.8169,
+          "isSite": false
+        }
+      ]
+    },
+    "ascent": {
+      "id": "ascent",
+      "displayName": "Ascent",
+      "image": "/maps/ascent.png",
+      "callouts": [
+        {
+          "name": "A Tree",
+          "u": 0.3982,
+          "v": 0.2946,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.6029,
+          "v": 0.259,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.4842,
+          "v": 0.2007,
+          "isSite": false
+        },
+        {
+          "name": "A Window",
+          "u": 0.2412,
+          "v": 0.2916,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.3501,
+          "v": 0.1425,
+          "isSite": true
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.8174,
+          "v": 0.569,
+          "isSite": false
+        },
+        {
+          "name": "Lobby",
+          "u": 0.7166,
+          "v": 0.6776,
+          "isSite": false
+        },
+        {
+          "name": "B Main",
+          "u": 0.405,
+          "v": 0.7121,
+          "isSite": false
+        },
+        {
+          "name": "Boat House",
+          "u": 0.2705,
+          "v": 0.8872,
+          "isSite": false
+        },
+        {
+          "name": "Mid Bottom",
+          "u": 0.3973,
+          "v": 0.4947,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.2855,
+          "v": 0.7373,
+          "isSite": true
+        },
+        {
+          "name": "Mid Catwalk",
+          "u": 0.525,
+          "v": 0.4111,
+          "isSite": false
+        },
+        {
+          "name": "Mid Cubby",
+          "u": 0.4548,
+          "v": 0.3361,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.1318,
+          "v": 0.4336,
+          "isSite": false
+        },
+        {
+          "name": "Garden",
+          "u": 0.2853,
+          "v": 0.3091,
+          "isSite": false
+        },
+        {
+          "name": "Mid Market",
+          "u": 0.2985,
+          "v": 0.497,
+          "isSite": false
+        },
+        {
+          "name": "Mid Courtyard",
+          "u": 0.4928,
+          "v": 0.4877,
+          "isSite": false
+        },
+        {
+          "name": "Mid Link",
+          "u": 0.5143,
+          "v": 0.6175,
+          "isSite": false
+        },
+        {
+          "name": "Mid Pizza",
+          "u": 0.3055,
+          "v": 0.4471,
+          "isSite": false
+        },
+        {
+          "name": "Rafters",
+          "u": 0.2392,
+          "v": 0.1441,
+          "isSite": false
+        },
+        {
+          "name": "Mid Top",
+          "u": 0.6648,
+          "v": 0.3805,
+          "isSite": false
+        },
+        {
+          "name": "A Wine",
+          "u": 0.4856,
+          "v": 0.0581,
+          "isSite": false
+        }
+      ]
+    },
+    "corrode": {
+      "id": "corrode",
+      "displayName": "Corrode",
+      "image": "/maps/corrode.png",
+      "callouts": [
+        {
+          "name": "Crane",
+          "u": 0.243,
+          "v": 0.2035,
+          "isSite": false
+        },
+        {
+          "name": "A Elbow",
+          "u": 0.3809,
+          "v": 0.1092,
+          "isSite": false
+        },
+        {
+          "name": "A Link",
+          "u": 0.4527,
+          "v": 0.3752,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.7082,
+          "v": 0.1967,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.6119,
+          "v": 0.0847,
+          "isSite": false
+        },
+        {
+          "name": "A Pocket",
+          "u": 0.4702,
+          "v": 0.1092,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.3984,
+          "v": 0.2579,
+          "isSite": true
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.9234,
+          "v": 0.5018,
+          "isSite": false
+        },
+        {
+          "name": "Yard",
+          "u": 0.4702,
+          "v": 0.1967,
+          "isSite": false
+        },
+        {
+          "name": "B Arch",
+          "u": 0.2182,
+          "v": 0.7169,
+          "isSite": false
+        },
+        {
+          "name": "Elbow",
+          "u": 0.3214,
+          "v": 0.8914,
+          "isSite": false
+        },
+        {
+          "name": "B Link",
+          "u": 0.3984,
+          "v": 0.5904,
+          "isSite": false
+        },
+        {
+          "name": "Lobby",
+          "u": 0.7204,
+          "v": 0.6167,
+          "isSite": false
+        },
+        {
+          "name": "B Main",
+          "u": 0.5787,
+          "v": 0.6902,
+          "isSite": false
+        },
+        {
+          "name": "Mid Bottom",
+          "u": 0.5384,
+          "v": 0.4907,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.4439,
+          "v": 0.6902,
+          "isSite": true
+        },
+        {
+          "name": "B Tower",
+          "u": 0.3214,
+          "v": 0.7462,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.1237,
+          "v": 0.4994,
+          "isSite": false
+        },
+        {
+          "name": "Mid Stairs",
+          "u": 0.4229,
+          "v": 0.4907,
+          "isSite": false
+        },
+        {
+          "name": "Mid Window",
+          "u": 0.3092,
+          "v": 0.4907,
+          "isSite": false
+        },
+        {
+          "name": "Mid Top",
+          "u": 0.3984,
+          "v": 0.4907,
+          "isSite": false
+        }
+      ]
+    },
+    "abyss": {
+      "id": "abyss",
+      "displayName": "Abyss",
+      "image": "/maps/abyss.png",
+      "callouts": [
+        {
+          "name": "A Bridge",
+          "u": 0.4696,
+          "v": 0.0383,
+          "isSite": false
+        },
+        {
+          "name": "A Link",
+          "u": 0.3015,
+          "v": 0.2732,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.7754,
+          "v": 0.2367,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.6337,
+          "v": 0.1922,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.4838,
+          "v": 0.1517,
+          "isSite": true
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.901,
+          "v": 0.423,
+          "isSite": false
+        },
+        {
+          "name": "A Tower",
+          "u": 0.4899,
+          "v": 0.255,
+          "isSite": false
+        },
+        {
+          "name": "Mid Bend",
+          "u": 0.5871,
+          "v": 0.6377,
+          "isSite": false
+        },
+        {
+          "name": "B Link",
+          "u": 0.3096,
+          "v": 0.662,
+          "isSite": false
+        },
+        {
+          "name": "Lobby",
+          "u": 0.826,
+          "v": 0.7956,
+          "isSite": false
+        },
+        {
+          "name": "B Main",
+          "u": 0.6235,
+          "v": 0.8604,
+          "isSite": false
+        },
+        {
+          "name": "B Nest",
+          "u": 0.6742,
+          "v": 0.903,
+          "isSite": false
+        },
+        {
+          "name": "Mid Bottom",
+          "u": 0.5466,
+          "v": 0.5324,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.4048,
+          "v": 0.8584,
+          "isSite": true
+        },
+        {
+          "name": "Mid Catwalk",
+          "u": 0.5425,
+          "v": 0.4514,
+          "isSite": false
+        },
+        {
+          "name": "B Danger",
+          "u": 0.5567,
+          "v": 0.9739,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.0727,
+          "v": 0.423,
+          "isSite": false
+        },
+        {
+          "name": "Mid Library",
+          "u": 0.4514,
+          "v": 0.5263,
+          "isSite": false
+        },
+        {
+          "name": "A Secret",
+          "u": 0.1881,
+          "v": 0.1942,
+          "isSite": false
+        },
+        {
+          "name": "A Security",
+          "u": 0.259,
+          "v": 0.1031,
+          "isSite": false
+        },
+        {
+          "name": "Mid Top",
+          "u": 0.3076,
+          "v": 0.4372,
+          "isSite": false
+        },
+        {
+          "name": "B Tower",
+          "u": 0.2975,
+          "v": 0.8179,
+          "isSite": false
+        },
+        {
+          "name": "A Vent",
+          "u": 0.4737,
+          "v": 0.3623,
+          "isSite": false
+        }
+      ]
+    },
+    "bind": {
+      "id": "bind",
+      "displayName": "Bind",
+      "image": "/maps/bind.png",
+      "callouts": [
+        {
+          "name": "A Exit",
+          "u": 0.9235,
+          "v": 0.5221,
+          "isSite": false
+        },
+        {
+          "name": "A Link",
+          "u": 0.5175,
+          "v": 0.592,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.7633,
+          "v": 0.6069,
+          "isSite": false
+        },
+        {
+          "name": "A Short",
+          "u": 0.6244,
+          "v": 0.4965,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.7341,
+          "v": 0.3334,
+          "isSite": true
+        },
+        {
+          "name": "A Teleporter",
+          "u": 0.6058,
+          "v": 0.4111,
+          "isSite": false
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.5815,
+          "v": 0.958,
+          "isSite": false
+        },
+        {
+          "name": "B Exit",
+          "u": 0.4729,
+          "v": 0.4412,
+          "isSite": false
+        },
+        {
+          "name": "B Hall",
+          "u": 0.2854,
+          "v": 0.2016,
+          "isSite": false
+        },
+        {
+          "name": "B Link",
+          "u": 0.4223,
+          "v": 0.5922,
+          "isSite": false
+        },
+        {
+          "name": "B Fountain",
+          "u": 0.2589,
+          "v": 0.6291,
+          "isSite": false
+        },
+        {
+          "name": "B Long",
+          "u": 0.1927,
+          "v": 0.5152,
+          "isSite": false
+        },
+        {
+          "name": "B Short",
+          "u": 0.3966,
+          "v": 0.5295,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.2919,
+          "v": 0.3122,
+          "isSite": true
+        },
+        {
+          "name": "B Teleporter",
+          "u": 0.1507,
+          "v": 0.4349,
+          "isSite": false
+        },
+        {
+          "name": "B Window",
+          "u": 0.3227,
+          "v": 0.4468,
+          "isSite": false
+        },
+        {
+          "name": "Bath",
+          "u": 0.8395,
+          "v": 0.4303,
+          "isSite": false
+        },
+        {
+          "name": "Attacker Side Cave",
+          "u": 0.5921,
+          "v": 0.7363,
+          "isSite": false
+        },
+        {
+          "name": "A Cubby",
+          "u": 0.5873,
+          "v": 0.4599,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.5169,
+          "v": 0.1037,
+          "isSite": false
+        },
+        {
+          "name": "Elbow",
+          "u": 0.1583,
+          "v": 0.306,
+          "isSite": false
+        },
+        {
+          "name": "B Garden",
+          "u": 0.2467,
+          "v": 0.4281,
+          "isSite": false
+        },
+        {
+          "name": "Lamps",
+          "u": 0.5817,
+          "v": 0.3392,
+          "isSite": false
+        },
+        {
+          "name": "A Tower",
+          "u": 0.7278,
+          "v": 0.2081,
+          "isSite": false
+        }
+      ]
+    },
+    "split": {
+      "id": "split",
+      "displayName": "Split",
+      "image": "/maps/split.png",
+      "callouts": [
+        {
+          "name": "Back",
+          "u": 0.2293,
+          "v": 0.1247,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.6505,
+          "v": 0.1661,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.4917,
+          "v": 0.2077,
+          "isSite": false
+        },
+        {
+          "name": "Rafters",
+          "u": 0.354,
+          "v": 0.2737,
+          "isSite": false
+        },
+        {
+          "name": "Ramps",
+          "u": 0.4717,
+          "v": 0.3598,
+          "isSite": false
+        },
+        {
+          "name": "A Screens",
+          "u": 0.1504,
+          "v": 0.257,
+          "isSite": false
+        },
+        {
+          "name": "A Sewer",
+          "u": 0.6575,
+          "v": 0.3183,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.3148,
+          "v": 0.1837,
+          "isSite": true
+        },
+        {
+          "name": "A Tower",
+          "u": 0.3158,
+          "v": 0.3359,
+          "isSite": false
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.8468,
+          "v": 0.5492,
+          "isSite": false
+        },
+        {
+          "name": "B Alley",
+          "u": 0.213,
+          "v": 0.7879,
+          "isSite": false
+        },
+        {
+          "name": "Back",
+          "u": 0.2636,
+          "v": 0.9399,
+          "isSite": false
+        },
+        {
+          "name": "B Link",
+          "u": 0.6573,
+          "v": 0.6997,
+          "isSite": false
+        },
+        {
+          "name": "B Garage",
+          "u": 0.542,
+          "v": 0.8685,
+          "isSite": false
+        },
+        {
+          "name": "B Rafters",
+          "u": 0.3687,
+          "v": 0.7473,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.3535,
+          "v": 0.8666,
+          "isSite": true
+        },
+        {
+          "name": "B Stairs",
+          "u": 0.3148,
+          "v": 0.6148,
+          "isSite": false
+        },
+        {
+          "name": "B Tower",
+          "u": 0.4296,
+          "v": 0.6844,
+          "isSite": false
+        },
+        {
+          "name": "Lobby",
+          "u": 0.6875,
+          "v": 0.7968,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.1429,
+          "v": 0.5305,
+          "isSite": false
+        },
+        {
+          "name": "Mid Bottom",
+          "u": 0.616,
+          "v": 0.5476,
+          "isSite": false
+        },
+        {
+          "name": "Mid Mail",
+          "u": 0.4671,
+          "v": 0.6075,
+          "isSite": false
+        },
+        {
+          "name": "Mid Top",
+          "u": 0.4836,
+          "v": 0.5399,
+          "isSite": false
+        },
+        {
+          "name": "Mid Vent",
+          "u": 0.4258,
+          "v": 0.4515,
+          "isSite": false
+        }
+      ]
+    },
+    "summit": {
+      "id": "summit",
+      "displayName": "Summit",
+      "image": "/maps/summit.png",
+      "callouts": [
+        {
+          "name": "Mid Bottom",
+          "u": 0.4843,
+          "v": 0.4164,
+          "isSite": false
+        },
+        {
+          "name": "Mid Top",
+          "u": 0.5368,
+          "v": 0.677,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.6943,
+          "v": 0.7408,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.6943,
+          "v": 0.5664,
+          "isSite": false
+        },
+        {
+          "name": "Garden",
+          "u": 0.7918,
+          "v": 0.4033,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.9174,
+          "v": 0.4033,
+          "isSite": true
+        },
+        {
+          "name": "Art",
+          "u": 0.7918,
+          "v": 0.2645,
+          "isSite": false
+        },
+        {
+          "name": "Cave",
+          "u": 0.9568,
+          "v": 0.2645,
+          "isSite": false
+        },
+        {
+          "name": "Hall",
+          "u": 0.6924,
+          "v": 0.2645,
+          "isSite": false
+        },
+        {
+          "name": "A Link",
+          "u": 0.6512,
+          "v": 0.3601,
+          "isSite": false
+        },
+        {
+          "name": "Lobby",
+          "u": 0.2893,
+          "v": 0.5945,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.5105,
+          "v": 0.0733,
+          "isSite": false
+        },
+        {
+          "name": "Mid Window",
+          "u": 0.4843,
+          "v": 0.3264,
+          "isSite": false
+        },
+        {
+          "name": "B Gym",
+          "u": 0.2799,
+          "v": 0.1895,
+          "isSite": false
+        },
+        {
+          "name": "B Trophy",
+          "u": 0.323,
+          "v": 0.2983,
+          "isSite": false
+        },
+        {
+          "name": "B Tower",
+          "u": 0.1562,
+          "v": 0.2158,
+          "isSite": false
+        },
+        {
+          "name": "B Drop",
+          "u": 0.053,
+          "v": 0.2401,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.1505,
+          "v": 0.3376,
+          "isSite": true
+        },
+        {
+          "name": "B Link",
+          "u": 0.3305,
+          "v": 0.4164,
+          "isSite": false
+        },
+        {
+          "name": "Mid Fountain",
+          "u": 0.5105,
+          "v": 0.5533,
+          "isSite": false
+        },
+        {
+          "name": "Mid Bend",
+          "u": 0.6362,
+          "v": 0.4933,
+          "isSite": false
+        },
+        {
+          "name": "Mid Tiles",
+          "u": 0.3649,
+          "v": 0.6068,
+          "isSite": false
+        },
+        {
+          "name": "B Main",
+          "u": 0.1862,
+          "v": 0.4914,
+          "isSite": false
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.0399,
+          "v": 0.8964,
+          "isSite": false
+        }
+      ]
+    },
+    "sunset": {
+      "id": "sunset",
+      "displayName": "Sunset",
+      "image": "/maps/sunset.png",
+      "callouts": [
+        {
+          "name": "Boba",
+          "u": 0.1256,
+          "v": 0.344,
+          "isSite": false
+        },
+        {
+          "name": "Mid Tiles",
+          "u": 0.5312,
+          "v": 0.656,
+          "isSite": false
+        },
+        {
+          "name": "B Market",
+          "u": 0.2348,
+          "v": 0.5312,
+          "isSite": false
+        },
+        {
+          "name": "B Site",
+          "u": 0.0437,
+          "v": 0.5624,
+          "isSite": true
+        },
+        {
+          "name": "B Main",
+          "u": 0.0593,
+          "v": 0.6716,
+          "isSite": false
+        },
+        {
+          "name": "Lobby",
+          "u": 0.2972,
+          "v": 0.7808,
+          "isSite": false
+        },
+        {
+          "name": "Mid Bottom",
+          "u": 0.342,
+          "v": 0.656,
+          "isSite": false
+        },
+        {
+          "name": "Mid Courtyard",
+          "u": 0.4064,
+          "v": 0.5624,
+          "isSite": false
+        },
+        {
+          "name": "A Lobby",
+          "u": 0.656,
+          "v": 0.656,
+          "isSite": false
+        },
+        {
+          "name": "Main",
+          "u": 0.6716,
+          "v": 0.5468,
+          "isSite": false
+        },
+        {
+          "name": "A Link",
+          "u": 0.734,
+          "v": 0.344,
+          "isSite": false
+        },
+        {
+          "name": "A Site",
+          "u": 0.7496,
+          "v": 0.4376,
+          "isSite": true
+        },
+        {
+          "name": "A Elbow",
+          "u": 0.8276,
+          "v": 0.5,
+          "isSite": false
+        },
+        {
+          "name": "Alley",
+          "u": 0.7808,
+          "v": 0.2504,
+          "isSite": false
+        },
+        {
+          "name": "Defender Side Spawn",
+          "u": 0.3449,
+          "v": 0.2188,
+          "isSite": false
+        },
+        {
+          "name": "Mid Top",
+          "u": 0.344,
+          "v": 0.3596,
+          "isSite": false
+        },
+        {
+          "name": "Attacker Side Spawn",
+          "u": 0.4688,
+          "v": 0.9856,
+          "isSite": false
+        }
+      ]
+    }
+  },
+  "teams": [
+    {
+      "teamId": "79",
+      "name": "Cloud9",
+      "isCloud9": true,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 45,
+      "totalWins": 23,
+      "totalRounds": 963,
+      "opBuyRate": 0.162,
+      "maps": [
+        "lotus",
+        "haven",
+        "pearl",
+        "icebox",
+        "fracture",
+        "ascent",
+        "corrode",
+        "abyss",
+        "bind",
+        "split"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "3429",
+      "name": "Cloud9 GC",
+      "isCloud9": true,
+      "circuit": "Game Changers",
+      "totalGames": 21,
+      "totalWins": 10,
+      "totalRounds": 442,
+      "opBuyRate": 0.254,
+      "maps": [
+        "lotus",
+        "haven",
+        "summit",
+        "pearl",
+        "split",
+        "sunset",
+        "abyss",
+        "ascent"
+      ],
+      "events": [
+        "Game Changers NA - Split 2 2026"
+      ]
+    },
+    {
+      "teamId": "1079",
+      "name": "Sentinels",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 73,
+      "totalWins": 44,
+      "totalRounds": 1520,
+      "opBuyRate": 0.096,
+      "maps": [
+        "lotus",
+        "split",
+        "pearl",
+        "haven",
+        "sunset",
+        "icebox",
+        "ascent",
+        "corrode",
+        "abyss",
+        "bind",
+        "fracture"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto",
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "96",
+      "name": "G2 Esports",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 72,
+      "totalWins": 52,
+      "totalRounds": 1534,
+      "opBuyRate": 0.27,
+      "maps": [
+        "lotus",
+        "haven",
+        "ascent",
+        "pearl",
+        "split",
+        "icebox",
+        "corrode",
+        "abyss",
+        "fracture",
+        "sunset",
+        "bind"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto",
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "81",
+      "name": "MIBR",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 55,
+      "totalWins": 28,
+      "totalRounds": 1189,
+      "opBuyRate": 0.299,
+      "maps": [
+        "lotus",
+        "split",
+        "icebox",
+        "haven",
+        "pearl",
+        "bind",
+        "abyss",
+        "ascent",
+        "sunset",
+        "corrode"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto",
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "97",
+      "name": "NRG",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 49,
+      "totalWins": 24,
+      "totalRounds": 1027,
+      "opBuyRate": 0.186,
+      "maps": [
+        "lotus",
+        "haven",
+        "bind",
+        "fracture",
+        "icebox",
+        "sunset",
+        "corrode",
+        "pearl",
+        "ascent",
+        "abyss"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "337",
+      "name": "100 Thieves",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 45,
+      "totalWins": 23,
+      "totalRounds": 951,
+      "opBuyRate": 0.147,
+      "maps": [
+        "bind",
+        "haven",
+        "icebox",
+        "split",
+        "lotus",
+        "pearl",
+        "sunset",
+        "fracture",
+        "corrode",
+        "ascent"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "48457",
+      "name": "KR\u00dc Esports",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 45,
+      "totalWins": 22,
+      "totalRounds": 903,
+      "opBuyRate": 0.144,
+      "maps": [
+        "haven",
+        "bind",
+        "lotus",
+        "icebox",
+        "split",
+        "ascent",
+        "abyss",
+        "fracture",
+        "pearl",
+        "corrode",
+        "sunset"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "1611",
+      "name": "Leviat\u00e1n Esports",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 40,
+      "totalWins": 17,
+      "totalRounds": 842,
+      "opBuyRate": 0.193,
+      "maps": [
+        "haven",
+        "lotus",
+        "icebox",
+        "ascent",
+        "split",
+        "pearl",
+        "fracture",
+        "sunset",
+        "bind",
+        "corrode"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "281",
+      "name": "Evil Geniuses",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 38,
+      "totalWins": 18,
+      "totalRounds": 818,
+      "opBuyRate": 0.247,
+      "maps": [
+        "lotus",
+        "pearl",
+        "haven",
+        "split",
+        "corrode",
+        "fracture",
+        "ascent",
+        "abyss",
+        "icebox",
+        "sunset",
+        "bind"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "3412",
+      "name": "LOUD",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 36,
+      "totalWins": 13,
+      "totalRounds": 787,
+      "opBuyRate": 0.244,
+      "maps": [
+        "split",
+        "haven",
+        "lotus",
+        "pearl",
+        "bind",
+        "icebox",
+        "ascent",
+        "sunset",
+        "fracture",
+        "corrode"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "99",
+      "name": "FURIA",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 29,
+      "totalWins": 5,
+      "totalRounds": 551,
+      "opBuyRate": 0.146,
+      "maps": [
+        "ascent",
+        "lotus",
+        "haven",
+        "pearl",
+        "corrode",
+        "split",
+        "fracture",
+        "icebox",
+        "sunset",
+        "abyss",
+        "bind"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "53367",
+      "name": "2GAME eSports",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 28,
+      "totalWins": 7,
+      "totalRounds": 555,
+      "opBuyRate": 0.173,
+      "maps": [
+        "lotus",
+        "haven",
+        "ascent",
+        "pearl",
+        "sunset",
+        "icebox",
+        "abyss",
+        "split",
+        "corrode",
+        "bind"
+      ],
+      "events": [
+        "VCT Americas - Kickoff 2025",
+        "VCT Americas - Stage 1 2025",
+        "VCT Americas - Stage 2 2025"
+      ]
+    },
+    {
+      "teamId": "94",
+      "name": "Fnatic",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 19,
+      "totalWins": 11,
+      "totalRounds": 419,
+      "opBuyRate": 0.29,
+      "maps": [
+        "lotus",
+        "split",
+        "sunset",
+        "ascent",
+        "icebox",
+        "haven",
+        "pearl"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    },
+    {
+      "teamId": "3427",
+      "name": "Shopify Rebellion Gold",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 17,
+      "totalWins": 10,
+      "totalRounds": 361,
+      "opBuyRate": 0.348,
+      "maps": [
+        "pearl",
+        "haven",
+        "sunset",
+        "corrode",
+        "abyss",
+        "split",
+        "bind"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "53638",
+      "name": "Made In Brazil",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 16,
+      "totalWins": 9,
+      "totalRounds": 333,
+      "opBuyRate": 0.168,
+      "maps": [
+        "split",
+        "pearl",
+        "bind",
+        "abyss",
+        "corrode",
+        "haven",
+        "sunset"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "53322",
+      "name": "WOLVES ESPORTS",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 16,
+      "totalWins": 9,
+      "totalRounds": 349,
+      "opBuyRate": 0.134,
+      "maps": [
+        "split",
+        "lotus",
+        "ascent",
+        "icebox",
+        "pearl",
+        "sunset"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    },
+    {
+      "teamId": "917",
+      "name": "Paper Rex",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 15,
+      "totalWins": 13,
+      "totalRounds": 347,
+      "opBuyRate": 0.185,
+      "maps": [
+        "lotus",
+        "split",
+        "sunset",
+        "pearl",
+        "icebox",
+        "ascent"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    },
+    {
+      "teamId": "53005",
+      "name": "Team Liquid Visa",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 13,
+      "totalWins": 9,
+      "totalRounds": 274,
+      "opBuyRate": 0.251,
+      "maps": [
+        "haven",
+        "corrode",
+        "bind",
+        "split",
+        "pearl",
+        "sunset"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "404",
+      "name": "Gen.G",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 10,
+      "totalWins": 5,
+      "totalRounds": 215,
+      "opBuyRate": 0.323,
+      "maps": [
+        "sunset",
+        "haven",
+        "split",
+        "lotus",
+        "icebox"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    },
+    {
+      "teamId": "3416",
+      "name": "VISA KR\u00dc Blaze",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 9,
+      "totalWins": 4,
+      "totalRounds": 189,
+      "opBuyRate": 0.192,
+      "maps": [
+        "bind",
+        "split",
+        "haven",
+        "pearl",
+        "corrode"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "48626",
+      "name": "Bilibili Gaming",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 8,
+      "totalWins": 3,
+      "totalRounds": 179,
+      "opBuyRate": 0.156,
+      "maps": [
+        "icebox",
+        "sunset",
+        "haven",
+        "lotus",
+        "ascent",
+        "split"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    },
+    {
+      "teamId": "3530",
+      "name": "G2 Gozen",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 8,
+      "totalWins": 4,
+      "totalRounds": 168,
+      "opBuyRate": 0.123,
+      "maps": [
+        "split",
+        "corrode",
+        "haven",
+        "bind",
+        "sunset"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "83",
+      "name": "Team Liquid",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 8,
+      "totalWins": 4,
+      "totalRounds": 187,
+      "opBuyRate": 0.059,
+      "maps": [
+        "sunset",
+        "icebox",
+        "haven",
+        "split",
+        "lotus"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    },
+    {
+      "teamId": "55477",
+      "name": "Ninetails",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 7,
+      "totalWins": 2,
+      "totalRounds": 132,
+      "opBuyRate": 0.143,
+      "maps": [
+        "bind",
+        "split",
+        "haven",
+        "pearl"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "53372",
+      "name": "GIANTX",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 6,
+      "totalWins": 2,
+      "totalRounds": 127,
+      "opBuyRate": 0.221,
+      "maps": [
+        "haven",
+        "split",
+        "abyss",
+        "pearl"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "56253",
+      "name": "Nova Esports GC",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 6,
+      "totalWins": 2,
+      "totalRounds": 129,
+      "opBuyRate": 0.209,
+      "maps": [
+        "haven",
+        "split",
+        "bind",
+        "corrode"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "48235",
+      "name": "Karmine Corp GC",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 5,
+      "totalWins": 3,
+      "totalRounds": 94,
+      "opBuyRate": 0.274,
+      "maps": [
+        "abyss",
+        "corrode",
+        "haven",
+        "sunset"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "3604",
+      "name": "Rex Regum Qeon",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 5,
+      "totalWins": 1,
+      "totalRounds": 100,
+      "opBuyRate": 0.125,
+      "maps": [
+        "ascent",
+        "icebox",
+        "lotus",
+        "haven"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    },
+    {
+      "teamId": "55641",
+      "name": "Xipto Esports",
+      "isCloud9": false,
+      "circuit": "Game Changers",
+      "totalGames": 5,
+      "totalWins": 1,
+      "totalRounds": 93,
+      "opBuyRate": 0.241,
+      "maps": [
+        "abyss",
+        "corrode",
+        "pearl",
+        "bind",
+        "split"
+      ],
+      "events": [
+        "Game Changers Championship - 2025"
+      ]
+    },
+    {
+      "teamId": "173",
+      "name": "Team Heretics",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 4,
+      "totalWins": 0,
+      "totalRounds": 81,
+      "opBuyRate": 0.151,
+      "maps": [
+        "pearl",
+        "icebox",
+        "lotus"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    },
+    {
+      "teamId": "54395",
+      "name": "Xi Lai Gaming",
+      "isCloud9": false,
+      "circuit": "VCT Americas / Masters",
+      "totalGames": 4,
+      "totalWins": 0,
+      "totalRounds": 75,
+      "opBuyRate": 0.143,
+      "maps": [
+        "sunset",
+        "lotus",
+        "icebox",
+        "haven"
+      ],
+      "events": [
+        "VALORANT Masters - Masters Toronto"
+      ]
+    }
+  ]
+}
