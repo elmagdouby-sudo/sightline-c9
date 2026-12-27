@@ -747,7 +747,9 @@ def main() -> None:
         "-shortest",
         str(OUT_VIDEO),
     ]
-    ff = subprocess.Popen(ff_cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    ff_log = BUILD_DIR / "ffmpeg.log"
+    ff_err_f = ff_log.open("wb")
+    ff = subprocess.Popen(ff_cmd, stdin=subprocess.PIPE, stdout=subprocess.DEVNULL, stderr=ff_err_f)
     assert ff.stdin is not None
 
     for f_idx in range(total_frames):
@@ -824,10 +826,10 @@ def main() -> None:
             print(f"  [render] {f_idx + 1}/{total_frames} frames ({100*(f_idx+1)/total_frames:.0f}%)", flush=True)
 
     ff.stdin.close()
-    stderr_out = ff.stderr.read().decode("utf-8", errors="ignore")
     rc = ff.wait()
+    ff_err_f.close()
     if rc != 0:
-        print("[showreel] FFmpeg ERROR:\n", stderr_out, flush=True)
+        print("[showreel] FFmpeg ERROR:\n", ff_log.read_text(encoding="utf-8", errors="ignore"), flush=True)
         sys.exit(rc)
 
     mb = OUT_VIDEO.stat().st_size / (1024 * 1024)
